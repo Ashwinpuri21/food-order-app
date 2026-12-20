@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Order App</title>
+  <link rel="stylesheet" href="food.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Food Order App</h1>
+
+    <div class="menu" id="menu-grid">
+      <div class="menu-item" data-id="1" data-name="Burger" data-price="300">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80" alt="Burger">
+        <div class="item-info">
+          <h3>Burger</h3>
+          <p>₹300</p>
+          <div class="action-area"><button class="add-to-cart">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-id="2" data-name="Pizza" data-price="150">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80" alt="Pizza">
+        <div class="item-info">
+          <h3>Pizza</h3>
+          <p>₹150</p>
+          <div class="action-area"><button class="add-to-cart">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-id="3" data-name="Pasta" data-price="400">
+        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=800&q=80" alt="Pasta">
+        <div class="item-info">
+          <h3>Pasta</h3>
+          <p>₹400</p>
+          <div class="action-area"><button class="add-to-cart">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-id="4" data-name="Biryani" data-price="320">
+        <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=800&q=80" alt="Biryani">
+        <div class="item-info">
+          <h3>Biryani</h3>
+          <p>₹320</p>
+          <div class="action-area"><button class="add-to-cart">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-id="5" data-name="Noodles" data-price="180">
+        <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=800&q=80" alt="Noodles">
+        <div class="item-info">
+          <h3>Noodles</h3>
+          <p>₹180</p>
+          <div class="action-area"><button class="add-to-cart">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-id="6" data-name="Sandwich" data-price="160">
+        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=80" alt="Sandwich">
+        <div class="item-info">
+          <h3>Sandwich</h3>
+          <p>₹160</p>
+          <div class="action-area"><button class="add-to-cart">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-id="7" data-name="French Fries" data-price="120">
+        <img src="https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=800&q=80" alt="French Fries">
+        <div class="item-info">
+          <h3>French Fries</h3>
+          <p>₹120</p>
+          <div class="action-area"><button class="add-to-cart">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-id="8" data-name="Chocolate Shake" data-price="150">
+        <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=800&q=80" alt="Chocolate Shake">
+        <div class="item-info">
+          <h3>Chocolate Shake</h3>
+          <p>₹150</p>
+          <div class="action-area"><button class="add-to-cart">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-id="9" data-name="Paneer Masala" data-price="260">
+        <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=800&q=80" alt="Paneer Masala">
+        <div class="item-info">
+          <h3>Paneer Masala</h3>
+          <p>₹260</p>
+          <div class="action-area"><button class="add-to-cart">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-id="10" data-name="Tacos" data-price="220">
+        <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=800&q=80" alt="Tacos">
+        <div class="item-info">
+          <h3>Tacos</h3>
+          <p>₹220</p>
+          <div class="action-area"><button class="add-to-cart">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-id="11" data-name="Cold Coffee" data-price="140">
+        <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=800&q=80" alt="Cold Coffee">
+        <div class="item-info">
+          <h3>Cold Coffee</h3>
+          <p>₹140</p>
+          <div class="action-area"><button class="add-to-cart">Add to Cart</button></div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-id="12" data-name="Chocolate Cake" data-price="190">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80" alt="Chocolate Cake">
+        <div class="item-info">
+          <h3>Chocolate Cake</h3>
+          <p>₹190</p>
+          <div class="action-area"><button class="add-to-cart">Add to Cart</button></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cart">
+      <h2>Your Cart</h2>
+      <ul id="cart-items"></ul>
+
+      <div class="checkout-fields" style="max-width:360px;margin:0 auto 14px;display:flex;flex-direction:column;gap:10px;">
+        <input type="text" id="customer-name" placeholder="Apna Naam" required style="padding:10px;border-radius:8px;border:1px solid #d1d5db;">
+        <input type="text" id="customer-pincode" placeholder="Pincode (6 digit)" maxlength="6" required style="padding:10px;border-radius:8px;border:1px solid #d1d5db;">
+      </div>
+
+      <p class="total-text">Total: ₹<span id="total-price">0.00</span></p>
+      <button id="place-order" disabled>Place Order</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

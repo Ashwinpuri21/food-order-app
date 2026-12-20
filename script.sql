@@ -1,0 +1,14 @@
+DROP DATABASE IF EXISTS food_app;
+CREATE DATABASE food_app;
+USE food_app;
+
+CREATE TABLE orders (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  order_items TEXT NOT NULL,
+  price DECIMAL(10, 2) NOT NULL,
+  pincode VARCHAR(10) NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+select*from orders;
